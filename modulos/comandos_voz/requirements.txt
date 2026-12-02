@@ -1,0 +1,2 @@
+-r ../salida_voz/requirements.txt
+vosk==0.3.45

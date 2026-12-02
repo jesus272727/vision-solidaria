@@ -1,0 +1,4 @@
+mysql-connector-python==26.10.0
+onnxruntime==1.31.1
+piper-tts==1.8.0
+python-dotenv==1.2.4

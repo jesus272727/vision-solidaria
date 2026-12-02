@@ -1,0 +1,28 @@
+{
+  "zonas": {
+    "izquierda": {
+      "a": 1.2788,
+      "b": 0.0
+    },
+    "centro": {
+      "a": 1.2953,
+      "b": 0.0
+    },
+    "derecha": {
+      "a": 1.292,
+      "b": 0.0
+    }
+  },
+  "puntos": [
+    {
+      "real": 1.0,
+      "modelo": {
+        "izquierda": 0.782,
+        "centro": 0.772,
+        "derecha": 0.774
+      }
+    }
+  ],
+  "modelo_profundidad": "yolo26s-depth",
+  "nota": "Provisional: solo escala con el punto de 1 m. Falta calibrar 2 y 3 m."
+}

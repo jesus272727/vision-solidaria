@@ -1,0 +1,16 @@
+<div class="panel view act" id="v-det" data-modulo="objetos">
+   <div class="ph"><div class="ic"><svg class="i" aria-hidden="true"><use href="#tgt"/></svg></div><div><h2>Detector de objetos</h2><p>Identifica objetos en tu entorno con Inteligencia Artificial</p></div><span class="live espera" id="estado" role="status">Conectando…</span></div>
+   <div class="main">
+    <div class="cam">
+     <img id="video" alt="Video de la cámara con los objetos detectados" hidden>
+     <div class="cargando" id="cargando"><div><div class="spin"></div><b>Preparando la cámara…</b><br><span>La primera vez puede tardar unos segundos.</span></div></div>
+    </div>
+    <div class="side">
+     <button class="btn p" data-accion="capturar"><svg class="i" aria-hidden="true"><use href="#cam"/></svg>Capturar imagen</button>
+     <button class="btn s" data-accion="detectar" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#play"/></svg><span>Pausar detección</span></button>
+     <h4 id="titulo-objetos">Objetos detectados</h4>
+     <div id="lista-objetos" aria-labelledby="titulo-objetos"><p class="vacio">Todavía no se detecta ningún objeto.</p></div>
+    </div>
+   </div>
+   <div class="foot"><svg class="i" aria-hidden="true"><use href="#info"/></svg>Coloca los objetos frente a la cámara. C captura, D pausa o reanuda, S calla la voz.<kbd>Q</kbd>Salir</div>
+  </div>

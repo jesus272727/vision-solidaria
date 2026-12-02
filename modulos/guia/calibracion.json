@@ -1,0 +1,35 @@
+{
+  "zonas": {
+    "izquierda": {
+      "a": 0.7423,
+      "b": 0.2182
+    },
+    "centro": {
+      "a": 0.7642,
+      "b": 0.2015
+    },
+    "derecha": {
+      "a": 0.7699,
+      "b": 0.1805
+    }
+  },
+  "puntos": [
+    {
+      "real": 1.0,
+      "modelo": {
+        "izquierda": 1.053,
+        "centro": 1.045,
+        "derecha": 1.064
+      }
+    },
+    {
+      "real": 2.0,
+      "modelo": {
+        "izquierda": 2.4,
+        "centro": 2.354,
+        "derecha": 2.363
+      }
+    }
+  ],
+  "modelo_profundidad": "depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf"
+}

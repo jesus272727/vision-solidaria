@@ -1,0 +1,29 @@
+<div class="panel view act" id="v-txt" data-modulo="texto">
+   <div class="ph"><div class="ic"><svg class="i" aria-hidden="true"><use href="#txt"/></svg></div><div><h2>Lector de texto</h2><p>Reconoce el texto de tu entorno y lo lee en voz alta</p></div><span class="live espera" id="estado" role="status">Conectando…</span></div>
+   <div class="main">
+    <div class="cam">
+     <img id="video" alt="Video de la cámara con el texto que se va reconociendo" hidden>
+     <div class="cargando" id="cargando"><div><div class="spin"></div><b>Preparando la cámara…</b><br><span>La primera vez puede tardar unos segundos.</span></div></div>
+    </div>
+    <div class="side">
+     <button class="btn p" data-accion="capturar-texto"><svg class="i" aria-hidden="true"><use href="#cam"/></svg>Capturar texto</button>
+     <button class="btn s" data-accion="leer"><svg class="i" aria-hidden="true"><use href="#play"/></svg>Leer en voz alta</button>
+     <button class="btn s" data-accion="buscar"><svg class="i" aria-hidden="true"><use href="#list"/></svg>Buscar documento</button>
+     <form class="nombre-form" id="form-buscar" role="search" hidden>
+      <label for="in-buscar">Buscar documento por nombre o palabra</label>
+      <input id="in-buscar" type="search" maxlength="100" autocomplete="off">
+      <div class="two"><button class="btn p" type="submit">Buscar</button><button class="btn s" type="button" data-cerrar>Cerrar</button></div>
+      <div id="resultados" role="list" aria-label="Documentos encontrados"></div>
+     </form>
+     <form class="nombre-form" id="form-nombre" hidden>
+      <label for="in-nombre">Nombre del documento</label>
+      <input id="in-nombre" maxlength="150" autocomplete="off">
+      <div class="two"><button class="btn p" type="submit">Guardar</button><button class="btn s" type="button" data-cancelar>Sin nombre</button></div>
+     </form>
+     <h4>Texto reconocido</h4>
+     <div class="txtbox" id="texto-reconocido" tabindex="0" role="region" aria-label="Texto reconocido">Aquí aparecerá el texto del documento que captures.</div>
+     <p class="nota" id="texto-nota"></p>
+    </div>
+   </div>
+   <div class="foot"><svg class="i" aria-hidden="true"><use href="#info"/></svg>Acerca el documento a la cámara y asegúrate de que tenga buena luz. C captura, L lee, B busca un documento guardado, S calla la voz.<kbd>Q</kbd>Salir</div>
+  </div>

@@ -1,0 +1,95 @@
+VISIÓN SOLIDARIA - COMANDOS DE LA PÁGINA WEB
+=============================================
+Página: http://127.0.0.1:8000
+(Las teclas no funcionan mientras se escribe en un cuadro de texto.)
+
+
+1. ATAJOS DE TECLADO
+--------------------
+
+Generales (en cualquier pantalla)
+  1      Inicio
+  2      Detector de objetos
+  3      Texto
+  4      Configuración
+  5      Mis documentos
+  6      Modo guía
+  Q      Regresar al inicio
+  S      Callar la voz
+  V      Activar / desactivar los comandos de voz
+  H      Escuchar la lista de atajos
+  N      Poner nombre al documento
+  B      Buscar un documento guardado
+
+Detector de objetos
+  C      Capturar
+  D      Pausar / reanudar la detección
+
+Modo guía
+  I      Llevarte a un objeto (elegir destino)
+  X      Cancelar el destino
+  A      Encender / apagar la guía de camino
+  P      Decir por dónde ir
+  C      Describir lo que hay al frente, con su distancia
+  D      Pausar / reanudar
+
+Texto
+  C      Capturar texto
+  L      Leer en voz alta
+  B      Buscar un documento guardado
+
+Mis documentos
+  Flecha arriba / abajo   Elegir documento
+  Inicio / Fin            Ir al primero / al último
+  Enter o L               Leer el documento
+
+En listas y cuadros abiertos (buscar, destino, nombre)
+  Esc    Cerrar / cancelar
+  Enter  Elegir
+
+
+2. COMANDOS DE VOZ
+------------------
+Se encienden con la tecla V (o el botón de la barra). Puedes decir
+cualquiera de las frases de cada renglón.
+
+Navegación
+  Inicio ............... "ir al inicio", "volver al inicio", "inicio"
+  Detector de objetos .. "detectar objetos", "buscar objetos", "detector de objetos"
+  Texto ................ "detectar texto", "detector de texto", "lector de texto",
+                         "buscar texto", "abrir detector de texto"
+  Configuración ........ "abrir configuración", "configuración"
+  Mis documentos ....... "mis documentos", "abrir documentos"
+  Modo guía ............ "modo guía", "abrir modo guía", "activar modo guía"
+
+Detector / cámara
+  Capturar ............. "capturar", "tomar foto", "capturar imagen",
+                         "capturar documento", "capturar texto"
+  Pausar ............... "pausar detección", "pausar guía", "pausar"
+  Reanudar ............. "reanudar detección", "reanudar guía", "reanudar"
+
+Modo guía
+  Qué hay al frente .... "qué hay al frente", "qué hay enfrente",
+                         "qué hay adelante", "describir"
+  Activar guía camino .. "guíame", "guiar camino", "activar guía de camino"
+  Apagar guía camino ... "dejar de guiar", "ya no me guíes",
+                         "desactivar guía de camino"
+  Por dónde ir ......... "por dónde voy", "por dónde camino", "hacia dónde voy"
+  Ir a un objeto ....... "llévame", "llévame a un objeto", "ir a un objeto"
+  Cancelar destino ..... "cancelar destino", "dejar de buscar", "ya no me lleves"
+
+Texto y documentos
+  Leer texto ........... "leer texto", "leer en voz alta"
+  Buscar documento ..... "buscar documento", "buscar un documento", "busca un documento"
+  Leer documento ....... "leer documento", "leer el documento", "escuchar documento"
+  Leer el último ....... "leer último documento", "leer el último documento"
+  Lista de documentos .. "qué documentos hay", "cuáles documentos hay"
+  Poner nombre ......... "poner nombre", "cambiar nombre"
+
+Generales
+  Callar la voz ........ "silencio", "cállate"
+  Ayuda ................ "ayuda", "lista de comandos"
+  Apagar comandos voz .. "desactivar comandos", "apagar comandos", "desactivar voz"
+
+Nota: mientras la voz está hablando, solo se escucha "silencio" / "cállate",
+para poder cortarla sin que reaccione a su propia voz.

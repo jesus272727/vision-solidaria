@@ -1,0 +1,34 @@
+# Entornos virtuales
+.venv/
+.venv_ocr/
+.venv_voz/
+__pycache__/
+*.pyc
+
+# Contraseñas / configuración local
+.env
+
+# Modelos pesados (se descargan aparte; GitHub no acepta archivos > 100 MB)
+*.pt
+*.ts
+*.onnx
+modulos/comandos_voz/modelo/
+
+# Datos generados (capturas de documentos, audios)
+modulos/deteccion_texto/capturas/
+modulos/detecion_objetos/capturas/
+modulos/salida_voz/audios/
+
+# Otros
+*.zip
+Imagen pegada*.png
+
+# Archivos locales que no se suben (vacíos, pruebas viejas, imágenes, respaldo)
+/main.py
+/requirements.txt
+/config/
+modulos/detecion_objetos/__init__.py
+pruebas/*.jpg
+pruebas/prueba_yolo*.py
+pruebas/prueba_grounding.py
+respaldo_profundidad_DAv2/

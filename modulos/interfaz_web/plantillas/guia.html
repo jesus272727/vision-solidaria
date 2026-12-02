@@ -1,0 +1,29 @@
+<div class="panel view act" id="v-gui" data-modulo="guia">
+   <div class="ph"><div class="ic"><svg class="i" aria-hidden="true"><use href="#nav"/></svg></div><div><h2>Modo guía</h2><p>Dice qué hay al frente, a qué distancia y por dónde caminar, te lleva a un objeto y avisa de obstáculos, escalones y cosas a la altura de la cabeza</p></div><span class="live espera" id="estado" role="status">Conectando…</span></div>
+   <p class="apoyo"><svg class="i" aria-hidden="true"><use href="#info"/></svg><span><b>Es un apoyo: no reemplaza al bastón ni al perro guía.</b> Las distancias son aproximadas.</span></p>
+   <p class="ruta destino" id="destino" hidden><span class="flecha" id="destino-flecha" aria-hidden="true"></span><b id="destino-texto"></b></p>
+   <p class="ruta" id="ruta" hidden><span class="flecha" id="ruta-flecha" aria-hidden="true"></span><b id="ruta-texto"></b></p>
+   <div class="main">
+    <div class="cam">
+     <img id="video" alt="Video de la cámara con los objetos y su distancia" hidden>
+     <div class="cargando" id="cargando"><div><div class="spin"></div><b>Preparando la cámara…</b><br><span>La primera vez puede tardar unos segundos.</span></div></div>
+    </div>
+    <div class="side">
+     <button class="btn p" data-accion="describir"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>Describir lo que hay</button>
+     <button class="btn s" data-accion="ir"><svg class="i" aria-hidden="true"><use href="#tgt"/></svg>Llévame a…</button>
+     <form class="nombre-form" id="form-destino" hidden>
+      <label for="sel-destino">¿A dónde te llevo?</label>
+      <select id="sel-destino"></select>
+      <div class="two"><button class="btn p" type="submit">Llévame</button><button class="btn s" type="button" data-cerrar>Cancelar</button></div>
+     </form>
+     <button class="btn s" data-accion="cancelar-ir" hidden>Dejar de ir</button>
+     <button class="btn s" data-accion="guiar" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#nav"/></svg><span>Guiar camino</span></button>
+     <button class="btn s" data-accion="donde"><svg class="i" aria-hidden="true"><use href="#info"/></svg>¿Por dónde voy?</button>
+     <button class="btn s" data-accion="detectar" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#play"/></svg><span>Pausar guía</span></button>
+     <p class="alto" id="alerta-guia" hidden></p>
+     <h4 id="titulo-objetos">Objetos y distancia</h4>
+     <div id="lista-objetos" aria-labelledby="titulo-objetos"><p class="vacio">Todavía no se detecta ningún objeto.</p></div>
+    </div>
+   </div>
+   <div class="foot"><svg class="i" aria-hidden="true"><use href="#info"/></svg>Apunta la cámara hacia donde caminas, un poco hacia abajo (unos 10 a 15 grados). I te lleva a un objeto (X lo cancela), A enciende o apaga la guía de camino, P dice por dónde ir, C describe lo que hay al frente, D pausa o reanuda, S calla la voz.<kbd>Q</kbd>Salir</div>
+  </div>

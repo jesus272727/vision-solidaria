@@ -1,0 +1,21 @@
+<div class="panel view act" id="v-doc" data-documentos>
+   <div class="ph"><div class="ic"><svg class="i" aria-hidden="true"><use href="#list"/></svg></div><div><h2>Mis documentos</h2><p>Escucha los documentos guardados o cámbiales el nombre</p></div></div>
+   <div class="main">
+    <div class="docs">
+     <h4 id="titulo-docs">Documentos guardados</h4>
+     <div id="lista-docs" role="list" aria-labelledby="titulo-docs"><p class="vacio">Cargando los documentos…</p></div>
+    </div>
+    <div class="side">
+     <button class="btn p" data-accion="leer"><svg class="i" aria-hidden="true"><use href="#play"/></svg>Leer en voz alta</button>
+     <button class="btn s" data-accion="nombrar"><svg class="i" aria-hidden="true"><use href="#txt"/></svg>Poner nombre</button>
+     <form class="nombre-form" id="form-nombre" hidden>
+      <label for="in-nombre">Nombre del documento</label>
+      <input id="in-nombre" maxlength="150" autocomplete="off">
+      <div class="two"><button class="btn p" type="submit">Guardar</button><button class="btn s" type="button" data-cancelar>Cancelar</button></div>
+     </form>
+     <h4 id="doc-titulo">Documento</h4>
+     <div class="txtbox" id="doc-texto" tabindex="0" role="region" aria-labelledby="doc-titulo">Elige un documento de la lista.</div>
+    </div>
+   </div>
+   <div class="foot"><svg class="i" aria-hidden="true"><use href="#info"/></svg>Flechas arriba y abajo eligen un documento. Enter o L lo lee, N le pone nombre, S calla la voz.<kbd>Q</kbd>Salir</div>
+  </div>
